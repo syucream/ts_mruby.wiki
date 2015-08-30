@@ -7,4 +7,4 @@
 - Directives
 - [Class and Method](https://github.com/syucream/ts_mruby/wiki/Class-and-Method)
 - Use Case
-- Design
+- [Design](https://github.com/syucream/ts_mruby/wiki/DesignDocs)
