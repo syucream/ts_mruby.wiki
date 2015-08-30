@@ -5,5 +5,5 @@
 - Install
 - Test
 - Directives
-- Class and Method
+- [Class and Method](https://github.com/syucream/ts_mruby/wiki/Class-and-Method)
 - Use Case
