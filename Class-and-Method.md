@@ -208,3 +208,44 @@ end
 #### ATS::Request#headers_out.all
 
 XXX Unsupported.
+
+
+## ATS::Connection Class
+
+### Method
+
+#### ATS::Connection#remote_ip
+
+```ruby
+c = ATS::Connection.new
+
+# $ curl -v http://192.168.12.9:8001/hello?a=1
+ATS.echo c.remote_ip # => 192.168.12.9
+```
+
+#### ATS::Connection#remote_port
+
+```ruby
+c = ATS::Connection.new
+
+# $ curl -v http://192.168.12.9:8001/hello?a=1
+ATS.echo c.remote_ip # => 54430
+```
+
+#### ATS::Connection#local_ip
+
+```ruby
+c = ATS::Connection.new
+
+# $ curl -v http://192.168.12.9:8001/hello?a=1
+ATS.echo c.remote_ip # => 192.168.12.9
+```
+
+#### ATS::Connection#local_port
+
+```ruby
+c = ATS::Connection.new
+
+# $ curl -v http://192.168.12.9:8001/hello?a=1
+ATS.echo c.remote_ip # => 8001
+```
