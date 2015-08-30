@@ -1,10 +1,10 @@
 # Class for ts_mruby
 
 ### Default
-- Kernel Class
-- ATS Class
-- ATS::Request Class
-- ATS::Connection Class
+- [Kernel Class](https://github.com/syucream/ts_mruby/wiki/Class-and-Method#kernel-class)
+- [ATS Class](https://github.com/syucream/ts_mruby/wiki/Class-and-Method#ats-class)
+- [ATS::Request Class](https://github.com/syucream/ts_mruby/wiki/Class-and-Method#atsrequest-class)
+- [ATS::Connection Class](https://github.com/syucream/ts_mruby/wiki/Class-and-Method#atsconnection-class)
 - ATS::Headers_in Class
 - ATS::Headers_out Class: TDB
 - ATS::Upstream Class: TDB
