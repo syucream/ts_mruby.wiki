@@ -1,6 +1,13 @@
+# Note
+
+Some items have below labels:
+
+* `[apache]` means this class/method works similar behavior to `mod_mruby`
+* `[ngx]` means this class/method works similar behavior to `ngx_mruby`
+* `[ex]` means this class/method is experimental yet
+
 # Class for ts_mruby
 
-### Default
 - [Kernel Class](https://github.com/syucream/ts_mruby/wiki/Class-and-Method#kernel-class)
 - [ATS Class](https://github.com/syucream/ts_mruby/wiki/Class-and-Method#ats-class)
 - [ATS::Request Class](https://github.com/syucream/ts_mruby/wiki/Class-and-Method#atsrequest-class)
