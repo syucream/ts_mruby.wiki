@@ -24,7 +24,7 @@ Some items have below labels:
 
 XXX Unsupported yet.
 
-#### server_name
+#### server_name [apache][ngx]
 
 get server software name
 ```ruby
