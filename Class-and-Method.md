@@ -107,11 +107,11 @@ ATS.redirect "https://github.com/syucream/ts_mruby", Nginx::HTTPMOVED_PERMANENTL
 
 ### Method
 
-#### ATS::Request#content_type=
-#### ATS::Request#content_type
-#### ATS::Request#request_line
-#### ATS::Request#request_line=
-#### ATS::Request#sub_request?
+#### ATS::Request#scheme [ngx]
+#### ATS::Request#content_type= [ngx]
+#### ATS::Request#content_type [ngx]
+#### ATS::Request#request_line [ngx]
+#### ATS::Request#request_line= [ngx]
 
 XXX Unsupported.
 
