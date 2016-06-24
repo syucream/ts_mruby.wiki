@@ -2,7 +2,7 @@
 
 Some items have below labels:
 
-* `[apache]` means this class/method works similar behavior to `mod_mruby`
+* `[ap]` means this class/method works similar behavior to `mod_mruby`
 * `[ngx]` means this class/method works similar behavior to `ngx_mruby`
 * `[ex]` means this class/method is experimental yet
 
@@ -24,7 +24,7 @@ Some items have below labels:
 
 XXX Unsupported yet.
 
-#### server_name [apache][ngx]
+#### server_name [ap][ngx]
 
 get server software name
 ```ruby
