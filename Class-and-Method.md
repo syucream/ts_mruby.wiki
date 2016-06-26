@@ -242,6 +242,15 @@ ATS.rputs hin["X-Remove-Header"] #=> nil
 
 XXX Unsupported.
 
+## ATS::Filter Class
+
+### Method
+
+#### ATS::Filter#body
+#### ATS::Filter#body=
+#### ATS::Filter#output
+
+XXX Unsupported.
 
 ## ATS::Connection Class
 
