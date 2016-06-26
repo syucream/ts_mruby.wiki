@@ -257,7 +257,7 @@ XXX Unsupported.
 
 #### ATS::Filter#body
 #### ATS::Filter#body=
-#### ATS::Filter#output
+#### ATS::Filter#output=
 
 XXX Unsupported.
 
