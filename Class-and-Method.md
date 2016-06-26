@@ -14,7 +14,7 @@ Some items have below labels:
 - [ATS::Connection Class](https://github.com/syucream/ts_mruby/wiki/Class-and-Method#atsconnection-class)
 - [ATS::Headers_in Class](https://github.com/syucream/ts_mruby/wiki/Class-and-Method#atsheaders_in-class)
 - [ATS::Headers_out Class](https://github.com/syucream/ts_mruby/wiki/Class-and-Method#atsheaders_out-class)
-- ATS::Upstream Class: Unsupported
+- [ATS::Upstream Class](https://github.com/syucream/ts_mruby/wiki/Class-and-Method#atsfilter-class)
 
 ## Kernel Class
 
