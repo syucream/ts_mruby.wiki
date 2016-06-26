@@ -179,6 +179,11 @@ ATS.echo r.args #=> a=1
 #### ATS::Request#args=
 set string to args
 
+
+## ATS::Headers_in Class
+
+### Method
+
 #### ATS::Headers_in[]
 
 ```ruby
@@ -209,6 +214,10 @@ end
 # => User-Agent: curl/7.29.0
 # => Accept: */*
 ```
+
+## ATS::Headers_out Class
+
+### Method
 
 #### ATS::Headers_out[]
 #### ATS::Headers_out[]=
