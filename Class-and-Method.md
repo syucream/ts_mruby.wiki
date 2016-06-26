@@ -179,30 +179,30 @@ ATS.echo r.args #=> a=1
 #### ATS::Request#args=
 set string to args
 
-#### ATS::Request#headers_in[]
+#### ATS::Headers_in[]
 
 ```ruby
-r = ATS::Request.new
-ATS.rputs r.headers_in["User-Agent"] #=> curl/7.29.0
+hin = ATS::Headers_in.new
+ATS.rputs hin["User-Agent"] #=> curl/7.29.0
 ```
 
-#### ATS::Request#headers_in[]=
+#### ATS::Headers_in[]=
 
 ```ruby
-r = ATS::Request.new
+hin = ATS::Headers_in.new
 
-ATS.rputs r.headers_in["User-Agent"] #=> curl/7.29.0
-r.headers_in["User-Agent"] = "test-agent"
-ATS.rputs r.headers_in["User-Agent"] #=> test-agent
+ATS.rputs hin["User-Agent"] #=> curl/7.29.0
+hin["User-Agent"] = "test-agent"
+ATS.rputs hin["User-Agent"] #=> test-agent
 ```
 
-#### ATS::Request#headers_in.all
+#### ATS::Headers_in.all
 
 ```ruby
-r = ATS::Request.new
+hin = ATS::Headers_in.new
 
-r.headers_in.all.keys.each do |k|
-  Server.echo "#{k}: #{r.headers_in[k]}"
+hin.all.keys.each do |k|
+  Server.echo "#{k}: #{hin[k]}"
 end
 # => $ curl -v http://192.168.12.9:8001/hello?a=1
 # => Host: 192.168.12.9:8001
@@ -210,9 +210,9 @@ end
 # => Accept: */*
 ```
 
-#### ATS::Request#headers_out[]
-#### ATS::Request#headers_out[]=
-#### ATS::Request#headers_out.all
+#### ATS::Headers_out[]
+#### ATS::Headers_out[]=
+#### ATS::Headers_out.all
 
 XXX Unsupported.
 
