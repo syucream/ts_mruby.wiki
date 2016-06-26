@@ -124,8 +124,8 @@ r = ATS::Request.new
 r.content_type = "text/plain"
 ```
 
-#### ATS::Request#request_line [ngx]
-#### ATS::Request#request_line= [ngx]
+#### ATS::Request#request_line
+#### ATS::Request#request_line=
 
 XXX Unsupported.
 
