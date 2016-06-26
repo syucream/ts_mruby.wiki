@@ -293,3 +293,14 @@ c = ATS::Connection.new
 # $ curl -v http://192.168.12.9:8001/hello?a=1
 ATS.echo c.remote_ip # => 8001
 ```
+
+## ATS::Upstream Class
+
+### Method
+
+#### ATS::Upstream#keepalive_cache
+#### ATS::Upstream#keepalive_cache=
+#### ATS::Upstream#server
+#### ATS::Upstream#server=
+
+XXX Unsupported.
