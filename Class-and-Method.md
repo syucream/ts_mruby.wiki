@@ -12,9 +12,9 @@ Some items have below labels:
 - [ATS Class](https://github.com/syucream/ts_mruby/wiki/Class-and-Method#ats-class)
 - [ATS::Request Class](https://github.com/syucream/ts_mruby/wiki/Class-and-Method#atsrequest-class)
 - [ATS::Connection Class](https://github.com/syucream/ts_mruby/wiki/Class-and-Method#atsconnection-class)
-- ATS::Headers_in Class
-- ATS::Headers_out Class: TDB
-- ATS::Upstream Class: TDB
+- [ATS::Headers_in Class](https://github.com/syucream/ts_mruby/wiki/Class-and-Method#atsheaders_in-class)
+- [ATS::Headers_out Class](https://github.com/syucream/ts_mruby/wiki/Class-and-Method#atsheaders_out-class)
+- ATS::Upstream Class: Unsupported
 
 ## Kernel Class
 
