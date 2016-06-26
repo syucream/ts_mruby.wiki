@@ -22,10 +22,6 @@ Some items have below labels:
 
 ### Method
 
-#### get_server_class
-
-XXX Unsupported yet.
-
 #### server_name [ap][ngx]
 
 get server software name
@@ -118,7 +114,16 @@ r.scheme #=> https
 ```
 
 #### ATS::Request#content_type= [ngx]
+
+set string to args
+
 #### ATS::Request#content_type [ngx]
+
+```ruby
+r = ATS::Request.new
+r.content_type = "text/plain"
+```
+
 #### ATS::Request#request_line [ngx]
 #### ATS::Request#request_line= [ngx]
 
@@ -186,6 +191,7 @@ ATS.echo r.args #=> a=1
 ```
 
 #### ATS::Request#args=
+
 set string to args
 
 
