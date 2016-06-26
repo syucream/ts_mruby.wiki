@@ -193,24 +193,24 @@ set string to args
 
 ### Method
 
-#### ATS::Headers_in[]
+#### ATS::Headers_in#[]
 
 ```ruby
 hin = ATS::Headers_in.new
 ATS.rputs hin["User-Agent"] #=> curl/7.29.0
 ```
 
-#### ATS::Headers_in[]=
+#### ATS::Headers_in#[]=
 
 ```ruby
-hin = ATS::Headers_in.new
+hin = ATS::Headers_in#new
 
 ATS.rputs hin["User-Agent"] #=> curl/7.29.0
 hin["User-Agent"] = "test-agent"
 ATS.rputs hin["User-Agent"] #=> test-agent
 ```
 
-#### ATS::Headers_in.all
+#### ATS::Headers_in#all
 
 ```ruby
 hin = ATS::Headers_in.new
@@ -224,7 +224,7 @@ end
 # => Accept: */*
 ```
 
-#### ATS::Headers_in.delete
+#### ATS::Headers_in#delete
 
 ```ruby
 hin = ATS::Headers_in.new
@@ -238,9 +238,10 @@ ATS.rputs hin["X-Remove-Header"] #=> nil
 
 ### Method
 
-#### ATS::Headers_out[]
-#### ATS::Headers_out[]=
-#### ATS::Headers_out.all
+#### ATS::Headers_out#[]
+#### ATS::Headers_out#[]=
+#### ATS::Headers_out#all
+#### ATS::Headers_out#delete
 
 XXX Unsupported.
 
