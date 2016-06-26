@@ -215,6 +215,16 @@ end
 # => Accept: */*
 ```
 
+#### ATS::Headers_in.delete
+
+```ruby
+hin = ATS::Headers_in.new
+
+hin["X-Remove-Header"] = "to be deleted!"
+hin.delete("X-Remove-Header")
+ATS.rputs hin["X-Remove-Header"] #=> nil
+```
+
 ## ATS::Headers_out Class
 
 ### Method
