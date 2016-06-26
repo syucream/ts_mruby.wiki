@@ -108,6 +108,13 @@ ATS.redirect "https://github.com/syucream/ts_mruby", Nginx::HTTPMOVED_PERMANENTL
 ### Method
 
 #### ATS::Request#scheme [ngx]
+
+```ruby
+# curl https://127.0.0.1/
+r = ATS::Request.new
+r.scheme #=> https
+```
+
 #### ATS::Request#content_type= [ngx]
 #### ATS::Request#content_type [ngx]
 #### ATS::Request#request_line [ngx]
