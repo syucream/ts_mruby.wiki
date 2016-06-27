@@ -2,7 +2,7 @@
 
 ## API/Library stacks
 
-ts_mruby calls [atscppapi](https://github.com/apache/trafficserver/tree/master/lib/atscppapi) basically.
+ts_mruby calls [atscppapi](https://github.com/apache/trafficserver/tree/master/lib/atscppapi), wrapped TS API by C++ classes basically.
 
 ![stack](images/stack.png)
 
