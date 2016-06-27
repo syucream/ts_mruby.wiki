@@ -240,8 +240,35 @@ ATS.rputs hin["X-Remove-Header"] #=> nil
 ### Method
 
 #### ATS::Headers_out#[]
-#### ATS::Headers_out#[]=
+
+XXX Unsupported.
+
+#### ATS::Headers_out#[]= [ex]
+
+**Note: This method works when ts_mruby is loaded as global plugin.**
+
+```ruby
+hout = ATS::Headers_out.new
+hout["X-ATS-Plugin"] = "modified header by ts_mruby"
+hout["Server"] = "ATS with ts_mruby"
+```
+
+```
+curl -v http://localhost/
+...
+< HTTP/1.1 200 OK
+< Server: ATS with ts_mruby
+...
+< Via: http/1.1 Macintosh.local (ApacheTrafficServer/6.0.0 [c sSf ])
+< X-ATS-Plugin: modified header by ts_mruby
+<
+...
+```
+
 #### ATS::Headers_out#all
+
+XXX Unsupported.
+
 #### ATS::Headers_out#delete
 
 XXX Unsupported.
