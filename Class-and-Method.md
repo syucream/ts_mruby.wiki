@@ -251,10 +251,24 @@ XXX Unsupported.
 ### Method
 
 #### ATS::Filter#body
-#### ATS::Filter#body=
-#### ATS::Filter#output=
 
 XXX Unsupported.
+
+#### ATS::Filter#body=
+
+```ruby
+f = ATS::Filter.new
+f.output = "Modified response body\n"
+```
+
+```
+$ curl -s http://localhost/
+Modified response body
+```
+
+#### ATS::Filter#output=
+
+alias `ATS::Filter#body=`
 
 ## ATS::Connection Class
 
