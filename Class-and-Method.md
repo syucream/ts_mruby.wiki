@@ -243,9 +243,7 @@ ATS.rputs hin["X-Remove-Header"] #=> nil
 
 XXX Unsupported.
 
-#### ATS::Headers_out#[]= [ex]
-
-**Note: This method works when ts_mruby is loaded as global plugin.**
+#### ATS::Headers_out#[]=
 
 ```ruby
 hout = ATS::Headers_out.new
