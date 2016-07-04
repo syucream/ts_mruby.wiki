@@ -269,7 +269,33 @@ XXX Unsupported.
 
 #### ATS::Headers_out#delete
 
-XXX Unsupported.
+original response:
+```
+curl -v http://localhost/
+...
+< HTTP/1.1 200 OK
+< Server: ATS
+...
+< Via: http/1.1 Macintosh.local (ApacheTrafficServer/6.0.0 [c sSf ])
+<
+...
+```
+
+```ruby
+hout = ATS::Headers_out.new
+hout.delete("Via")
+```
+
+customized response:
+```
+curl -v http://localhost/
+...
+< HTTP/1.1 200 OK
+< Server: ATS
+...
+<
+...
+```
 
 ## ATS::Filter Class
 
