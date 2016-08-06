@@ -305,7 +305,7 @@ curl -v http://localhost/
 
 XXX Unsupported.
 
-#### ATS::Filter#body=
+#### ATS::Filter#body= [ngx]
 
 ```ruby
 f = ATS::Filter.new
@@ -317,9 +317,32 @@ $ curl -s http://localhost/
 Modified response body
 ```
 
-#### ATS::Filter#output=
+#### ATS::Filter#output= [ngx]
 
 alias `ATS::Filter#body=`
+
+#### ATS::Filter#transform! [ex]
+
+Enable reading response body and rewriting it.
+
+```ruby
+f = ATS::Filter.new
+f.transform! do |body|
+  # append text to the end of response body
+  body + "rewritted by ts_mruby :D"
+end
+```
+
+**NOTE: the block may execute another mruby VM, so you must not access outer scope.**
+
+```ruby
+txt = "rewritted by ts_mruby :D"
+f = ATS::Filter.new
+f.transform! do |body|
+  # You most avoid it! this block can't use txt, declared in outer scope.
+  body + txt
+end
+```
 
 ## ATS::Connection Class
 
@@ -366,8 +389,16 @@ ATS.echo c.remote_ip # => 8001
 ### Method
 
 #### ATS::Upstream#keepalive_cache
-#### ATS::Upstream#keepalive_cache=
-#### ATS::Upstream#server
-#### ATS::Upstream#server=
 
 XXX Unsupported.
+
+#### ATS::Upstream#keepalive_cache=
+
+XXX Unsupported.
+
+#### ATS::Upstream#server= [ngx]
+
+```ruby
+upstream = ATS::Upstream.new
+upstream.server = "www.google.com:80"
+```
