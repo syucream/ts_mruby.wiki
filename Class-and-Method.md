@@ -97,7 +97,7 @@ ATS.echo ATS.trafficserver_version #=> Apache Traffic Server 5.0.0
 #### ATS.redirect
 
 ```ruby
-ATS.redirect "https://github.com/syucream/ts_mruby", Nginx::HTTPMOVED_PERMANENTLY
+ATS.redirect "https://github.com/syucream/ts_mruby", ATS::HTTPMOVED_PERMANENTLY
 ```
 
 
