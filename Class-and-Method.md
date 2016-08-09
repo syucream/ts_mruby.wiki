@@ -2,8 +2,8 @@
 
 Some items have below labels:
 
-* `[ap]` means this class/method works similar behavior to `mod_mruby`
-* `[ngx]` means this class/method works similar behavior to `ngx_mruby`
+* `[ap]` means this class/method works similar behavior to [mod_mruby](https://github.com/matsumoto-r/mod_mruby)
+* `[ngx]` means this class/method works similar behavior to [ngx_mruby](https://github.com/matsumoto-r/ngx_mruby)
 * `[ex]` means this class/method is experimental yet
 
 # Class for ts_mruby
@@ -159,10 +159,6 @@ r = ATS::Request.new
 ATS.echo r.method #=> GET
 ```
 
-#### ATS::Request#method=
-
-XXX Unsupported.
-
 #### ATS::Request#protocol
 
 ```ruby
@@ -171,10 +167,6 @@ r = ATS::Request.new
 # curl -v http://192.168.12.9:8001/hello?a=1
 ATS.echo r.protocol #=> HTTP/1.1
 ```
-
-#### ATS::Request#protocol=
-
-XXX Unsupported.
 
 #### ATS::Request#args
 
@@ -301,10 +293,6 @@ curl -v http://localhost/
 
 ### Method
 
-#### ATS::Filter#body
-
-XXX Unsupported.
-
 #### ATS::Filter#body= [ngx]
 
 ```ruby
@@ -387,14 +375,6 @@ ATS.echo c.remote_ip # => 8001
 ## ATS::Upstream Class
 
 ### Method
-
-#### ATS::Upstream#keepalive_cache
-
-XXX Unsupported.
-
-#### ATS::Upstream#keepalive_cache=
-
-XXX Unsupported.
 
 #### ATS::Upstream#server= [ngx]
 
