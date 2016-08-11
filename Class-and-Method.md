@@ -231,10 +231,6 @@ ATS.rputs hin["X-Remove-Header"] #=> nil
 
 ### Method
 
-#### ATS::Headers_out#[]
-
-XXX Unsupported.
-
 #### ATS::Headers_out#[]=
 
 ```ruby
@@ -254,10 +250,6 @@ curl -v http://localhost/
 <
 ...
 ```
-
-#### ATS::Headers_out#all
-
-XXX Unsupported.
 
 #### ATS::Headers_out#delete
 
