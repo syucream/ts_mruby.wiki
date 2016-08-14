@@ -16,6 +16,8 @@ Some items have below labels:
 - [ATS::Headers_out Class](https://github.com/syucream/ts_mruby/wiki/Class-and-Method#atsheaders_out-class)
 - [ATS::Filter Class](https://github.com/syucream/ts_mruby/wiki/Class-and-Method#atsfilter-class)
 - [ATS::Upstream Class](https://github.com/syucream/ts_mruby/wiki/Class-and-Method#atsupstream-class)
+- [ATS::Records Class](https://github.com/syucream/ts_mruby/wiki/Class-and-Method#atsrecords-class)
+
 
 
 ## Kernel Class
@@ -303,7 +305,7 @@ alias `ATS::Filter#body=`
 
 #### ATS::Filter#transform! [ex]
 
-Enable reading response body and rewriting it.
+Enable reading response body and rewriting it by using block or Proc object.
 
 ```ruby
 f = ATS::Filter.new
@@ -373,4 +375,26 @@ ATS.echo c.remote_ip # => 8001
 ```ruby
 upstream = ATS::Upstream.new
 upstream.server = "www.google.com:80"
+```
+
+## ATS::Records Class [ex]
+
+Getter/setter for [ATS overridable configs](http://trafficserver.readthedocs.io/en/latest/developer-guide/api/types/TSOverridableConfigKey.en.html).
+See also [config entries](http://trafficserver.readthedocs.io/en/latest/admin-guide/files/records.config.en.html).
+
+### Method
+
+#### ATS::Records#get [ex]
+
+```ruby
+records = ATS::Records.new
+records.get ATS::Records::TS_CONFIG_HTTP_INSERT_RESPONSE_VIA_STR #=> 0, 1 or 2
+```
+
+#### ATS::Records#set [ex]
+
+```ruby
+records = ATS::Records.new
+# override to insert response 'via' header field.
+records.set ATS::Records::TS_CONFIG_HTTP_INSERT_RESPONSE_VIA_STR 2
 ```
