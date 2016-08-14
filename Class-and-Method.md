@@ -377,7 +377,7 @@ upstream = ATS::Upstream.new
 upstream.server = "www.google.com:80"
 ```
 
-## ATS::Records Class [ex]
+## ATS::Records Class
 
 Getter/setter for [ATS overridable configs](http://trafficserver.readthedocs.io/en/latest/developer-guide/api/types/TSOverridableConfigKey.en.html).
 See also [config entries](http://trafficserver.readthedocs.io/en/latest/admin-guide/files/records.config.en.html).
