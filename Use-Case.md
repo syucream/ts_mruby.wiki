@@ -31,15 +31,15 @@ map /test http://127.0.0.1/ @plugin=ts_mruby.so @pparam=etc/trafficserver/unifie
 
 TBD...
 
-## Header rewriting (It can replace [Header Rewrite Plugin](https://trafficserver.readthedocs.io/en/latest/admin-guide/plugins/header_rewrite.en.html), maybe...)
+## Header rewriting (An alternative of [Header Rewrite Plugin](https://trafficserver.readthedocs.io/en/latest/admin-guide/plugins/header_rewrite.en.html))
 
 TBD...
 
-## Regexp base reverse proxy rule (It can replace [Regex Remap Plugin](https://trafficserver.readthedocs.io/en/latest/admin-guide/plugins/regex_remap.en.html), maybe...)
+## Regexp base reverse proxy rule (An alternative of [Regex Remap Plugin](https://trafficserver.readthedocs.io/en/latest/admin-guide/plugins/regex_remap.en.html))
 
 TBD...
 
-## Flexible overriding configuratrions (It can replace [Configuration Remap Plugin](https://trafficserver.readthedocs.io/en/latest/admin-guide/plugins/conf_remap.en.html), maybe...)
+## Flexible overriding configuratrions (An alternative of [Configuration Remap Plugin](https://trafficserver.readthedocs.io/en/latest/admin-guide/plugins/conf_remap.en.html))
 
 TBD...
 
