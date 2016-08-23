@@ -4,7 +4,7 @@
 
 ## Documents
 
-- [Install](https://github.com/syucream/ts_mruby/blob/master/INSTALL)
+- [Install](https://github.com/syucream/ts_mruby/wiki/Install)
 - [Directives](https://github.com/syucream/ts_mruby/wiki/Directives)
 - [Class and Method](https://github.com/syucream/ts_mruby/wiki/Class-and-Method)
 - [Use Case](https://github.com/syucream/ts_mruby/wiki/Use-Case)
