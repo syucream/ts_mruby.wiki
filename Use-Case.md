@@ -33,7 +33,13 @@ TBD...
 
 ## Header rewriting (An alternative of [Header Rewrite Plugin](https://trafficserver.readthedocs.io/en/latest/admin-guide/plugins/header_rewrite.en.html))
 
-TBD...
+```ruby
+r = ATS::Request.new
+conn = ATS::Connection.new
+r.headers_in["X-ATS-Plugin"] = "ts_mruby"
+r.headers_in["X-Forwarded-For"] = conn.remote_ip
+r.headers_in.delete("Cookie")
+```
 
 ## Regexp base reverse proxy rule (An alternative of [Regex Remap Plugin](https://trafficserver.readthedocs.io/en/latest/admin-guide/plugins/regex_remap.en.html))
 
@@ -55,4 +61,4 @@ TBD...
 
 ## Image resizer
 
-TBD...
+See https://github.com/syucream/ts_mruby/tree/master/examples/resizer
