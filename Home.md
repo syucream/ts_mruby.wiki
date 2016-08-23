@@ -7,7 +7,7 @@
 - [Install](https://github.com/syucream/ts_mruby/blob/master/INSTALL)
 - [Directives](https://github.com/syucream/ts_mruby/wiki/Directives)
 - [Class and Method](https://github.com/syucream/ts_mruby/wiki/Class-and-Method)
-- Use Case
+- [Use Case](https://github.com/syucream/ts_mruby/wiki/Use-Case)
 - [Design](https://github.com/syucream/ts_mruby/wiki/DesignDocs)
 
 ## what's ts_mruby?
