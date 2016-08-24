@@ -29,7 +29,17 @@ map /test http://127.0.0.1/ @plugin=ts_mruby.so @pparam=etc/trafficserver/unifie
 
 ## Load balancing
 
-TBD...
+* Randomize a target host of ATS origin server.
+
+```ruby
+backends = [
+  "127.0.0.1:8001",
+  "127.0.0.1:8002",
+  "127.0.0.1:8003",
+]
+upstream = ATS::Upstream.new
+upstream.server = backends[rand(backends.length)]
+```
 
 ## Header rewriting (An alternative of [Header Rewrite Plugin](https://trafficserver.readthedocs.io/en/latest/admin-guide/plugins/header_rewrite.en.html))
 
