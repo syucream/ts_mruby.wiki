@@ -1,6 +1,7 @@
 # Use Case
 
-There are some examples on `example/` directory.
+* There are some examples on `example/` directory.
+* You may replace some ATS plugins.
 
 ## Hello world
 
