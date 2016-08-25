@@ -61,13 +61,49 @@ TBD...
 
 ## Change to maintenance mode with Redis
 
-Ready to write ...
+```ruby
+redis = Redis.new '127.0.0.1', 6789
+
+if redis['ts_maint']
+  body = <<'EOS'
+<html>
+  <head>
+    <title>Message from your proxy ...</title>
+  </head>
+  <body>
+    <p>Sorry, maintainance mode now ...</p>
+  </body>
+</html>
+EOS
+  ATS::echo body
+end
+```
 
 ## Markdown Web Page
 
-???
+```ruby
+discount = Discount.new("http://kevinburke.bitbucket.org/markdowncss/markdown.css", "Markdown Web page example")
+md = <<'EOS'
+# Markdown Web page example
 
-## Output Filter Convering Markdown to HTML
+* You can write web pages by Markdown format.
+* The doc will converted to html when HTTP requests come.
+
+## Requirements
+
+* [mruby-discount](https://github.com/matsumoto-r/mruby-discount)
+
+## Example
+
+* This .rb file is it!
+EOS
+
+html = discount.header
+html << discount.md2html(md)
+html << discount.footer
+
+ATS::rputs html
+```
 
 ## Image resizer
 
