@@ -53,11 +53,27 @@ r.headers_in.delete("Cookie")
 
 ## Regexp base reverse proxy rule (An alternative of [Regex Remap Plugin](https://trafficserver.readthedocs.io/en/latest/admin-guide/plugins/regex_remap.en.html))
 
-TBD...
+```ruby
+req = ATS::Request.new
+path = req.uri + req.args
+
+if path =~ /^\/(ogre.*)\/bad/
+  ATS::return ATS::HTTP_NOT_FOUND
+elsif path =~ /^\/oldurl\/(.*)$/
+  ATS::redirect 'http://news.example.com/new/' + $1, ATS::HTTP_MOVED_TEMPORARILY
+end
+```
 
 ## Flexible overriding configuratrions (An alternative of [Configuration Remap Plugin](https://trafficserver.readthedocs.io/en/latest/admin-guide/plugins/conf_remap.en.html))
 
-TBD...
+* Enable cache:
+
+```ruby
+records = ATS::Records.new
+records.set ATS::Records::TS_CONFIG_HTTP_CACHE_HTTP, 1
+```
+
+* See also [TSHttpOverridableConfig](https://trafficserver.readthedocs.io/en/latest/developer-guide/api/functions/TSHttpOverridableConfig.en.html#ts-overridable-config) about overridable values.
 
 ## Change to maintenance mode with Redis
 
