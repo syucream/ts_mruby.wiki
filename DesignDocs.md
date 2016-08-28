@@ -6,6 +6,13 @@ ts_mruby calls [atscppapi](https://github.com/apache/trafficserver/tree/master/l
 
 ![stack](images/stack.png)
 
+## Server hook usage
+
+Apache Traffic Server supports [various hooks](https://trafficserver.readthedocs.io/en/latest/developer-guide/plugins/hooks-and-transactions/index.en.html).
+ts_mruby uses `READ_REQUEST_HDR_HOOK` mainly and `response body transform` if necessary. other hooks are unsupported yet.
+
+![hooks](images/hooks.png)
+
 ## Thread shared/local Data
 
 All of thread share mruby scirpts as string. And each thread has own mruby VM(mrb_state) and RProc's poinging to compiled code.
