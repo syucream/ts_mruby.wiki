@@ -24,9 +24,19 @@ Some items have below labels:
 
 ### Method
 
+#### get_server_class [ap][ngx]
+
+Get server class, `ATS` in ts_mruby.
+
+```ruby
+Server = get_server_class
+Server::echo 'Hello, World.'
+```
+
 #### server_name [ap][ngx]
 
 get server software name
+
 ```ruby
 if server_name == "NGINX"
   Server = Nginx
@@ -41,14 +51,14 @@ end
 
 ### Method
 
-#### ATS.rputs
+#### ATS.rputs [ap][ngx]
 
 create response text
 ```ruby
 ATS.rputs "hello ts_mruby world!"
 ```
 
-#### ATS.echo
+#### ATS.echo [ap][ngx]
 
 create response text which is terminated with a newline
 ```ruby
@@ -59,7 +69,7 @@ is equal to
 ATS.rputs "hello ts_mruby world!¥n"
 ```
 
-#### ATS.return
+#### ATS.return [ap][ngx]
 
 return ATS status code
 ```ruby
