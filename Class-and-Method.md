@@ -171,6 +171,10 @@ r = ATS::Request.new
 ATS.echo r.method #=> GET
 ```
 
+#### ATS::Request#method=
+
+set string to method
+
 #### ATS::Request#protocol
 
 ```ruby
