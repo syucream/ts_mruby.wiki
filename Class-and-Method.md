@@ -17,7 +17,7 @@ Some items have below labels:
 - [ATS::Filter Class](https://github.com/syucream/ts_mruby/wiki/Class-and-Method#atsfilter-class)
 - [ATS::Upstream Class](https://github.com/syucream/ts_mruby/wiki/Class-and-Method#atsupstream-class)
 - [ATS::Records Class](https://github.com/syucream/ts_mruby/wiki/Class-and-Method#atsrecords-class)
-- [ATS::EventSystem Class](https://github.com/syucream/ts_mruby/wiki/Class-and-Method#eventsystem-class)
+- [ATS::EventSystem Class](https://github.com/syucream/ts_mruby/wiki/Class-and-Method#atseventsystem-class)
 
 
 
