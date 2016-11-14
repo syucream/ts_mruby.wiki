@@ -17,6 +17,7 @@ Some items have below labels:
 - [ATS::Filter Class](https://github.com/syucream/ts_mruby/wiki/Class-and-Method#atsfilter-class)
 - [ATS::Upstream Class](https://github.com/syucream/ts_mruby/wiki/Class-and-Method#atsupstream-class)
 - [ATS::Records Class](https://github.com/syucream/ts_mruby/wiki/Class-and-Method#atsrecords-class)
+- [ATS::EventSystem Class](https://github.com/syucream/ts_mruby/wiki/Class-and-Method#eventsystem-class)
 
 
 
@@ -411,4 +412,32 @@ records.get ATS::Records::TS_CONFIG_HTTP_INSERT_RESPONSE_VIA_STR #=> 0, 1 or 2
 records = ATS::Records.new
 # override to insert response 'via' header field.
 records.set ATS::Records::TS_CONFIG_HTTP_INSERT_RESPONSE_VIA_STR 2
+```
+
+## ATS::EventSystem Class
+
+It enables mruby scripts to register an event handler.
+Usable events are some of [ATS hooks](https://docs.trafficserver.apache.org/en/latest/developer-guide/plugins/hooks-and-transactions/index.en.html).
+
+### Method
+
+#### ATS::EventSystem#register [ex]
+
+```ruby
+class MyHandler 
+  def on_send_request_hdr
+    # A handler for SEND_REQUEST_HDR_HOOK.
+  end
+
+  def on_read_response_hdr
+    # A handler for READ_RESPONSE_HDR_HOOK.
+  end
+
+  def on_send_response_hdr
+    # A handler for SEND_RESPONSE_HDR_HOOK.
+  end
+end
+
+es = ATS::EventSystem.new
+es.register MyHandler
 ```
