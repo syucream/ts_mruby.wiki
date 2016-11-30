@@ -17,15 +17,20 @@ How to build trafficserver, see the documents in its repository.
 ```
 $ cd trafficserver
 $ autoreconf -if
+
+# If you use trafficserver-7.0.0+, remove '--enable-cppapi' option.
 $ ./configure --enable-cppapi
+
 $ make
 $ make install
 ```
 
-### 3. Clone mruby's repository
+### 3. Clone ts_mruby's repository
 
 ```
-$ git clone https://github.com/mruby/mruby.git
+$ git clone https://github.com/syucream/ts_mruby.git
+$ git submodule init
+$ git submodule update
 ```
 
 ### 4. (Optional) If you want to use mruby extentions in mrbgems, write build_config.rb as you wish
@@ -39,7 +44,7 @@ $ vim build_config.rb
 
 ```
 $ autoreconf -if
-$ ./configure --with-ts-prefix-root=/path/to/trafficserver/ --with-mruby-root=/path/to/mruby/
+$ ./configure --with-ts-prefix-root=/path/to/trafficserver/
 ```
 
 ### 6. Build libmruby.a which is the static library of mruby
